@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10121b">
+<title>CLIX BOT</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#10121b;--panel:#1b2030;--text:#f7f8fc;--muted:#a7adbf;--green:#9cff4f;--line:#ffffff19}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}.glow{position:fixed;width:360px;height:360px;border-radius:50%;filter:blur(100px);opacity:.12;pointer-events:none;background:#9cff4f;z-index:-1}.g1{right:0;top:80px}.g2{left:-180px;bottom:0;background:#705cff}
+header{height:78px;max-width:1120px;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px}.brand svg{width:38px}.brand b{color:var(--green)}nav{display:flex;gap:28px;color:var(--muted);font-size:13px}nav a:hover,footer a:hover{color:var(--green)}
+.btn{display:inline-flex;gap:14px;align-items:center;padding:15px 20px;border-radius:9px;background:var(--green);color:#11150d;font-weight:800;font-size:13px;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.ghost{background:transparent;border:1px solid var(--line);color:white}
+main{max-width:1120px;margin:auto;padding:0 24px}.hero{min-height:550px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;padding:75px 0}.tag{color:var(--green);font-size:10px;font-weight:800;letter-spacing:3px}.tag:before{content:"";display:inline-block;width:7px;height:7px;background:var(--green);border-radius:50%;margin:0 9px 1px 0}h1{font-size:clamp(48px,6vw,76px);line-height:1.03;letter-spacing:-4px;margin:20px 0}.green{color:var(--green)}.lead{max-width:470px;color:var(--muted);font-size:15px;line-height:1.9}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.art{height:360px;display:grid;place-items:center;position:relative}.ring{position:absolute;width:330px;height:260px;border:1px solid #9cff4f55;border-radius:50%;transform:rotate(-25deg)}.ring.r2{width:260px;height:340px;transform:rotate(35deg);border-color:#8c7cff55}.logo{width:235px;height:265px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(145deg,#293044,#171a26);box-shadow:0 35px 80px #0008;display:grid;place-items:center;align-content:center;transform:rotate(-5deg)}.logo svg{width:175px}.logo strong{font-size:23px;letter-spacing:2px}.logo strong span{color:var(--green)}.logo small{font-size:8px;color:var(--muted);letter-spacing:3px;margin-top:7px}.chip{position:absolute;background:#252b3c;border:1px solid var(--line);border-radius:8px;padding:11px 14px;font-size:11px;font-weight:700}.c1{top:30px;right:0}.c2{bottom:25px;left:0;color:var(--green)}
+.stats{border-block:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding:23px 0}.stats div{display:flex;align-items:center;justify-content:center;gap:13px;color:var(--muted);font-size:12px}.stats b{font-size:23px;color:var(--green)}
+section.content{padding:90px 0}.center{text-align:center;max-width:620px;margin:0 auto 38px}.center h2,.about h2{font-size:clamp(30px,4vw,44px);letter-spacing:-2px;margin:15px 0}.center p,.about p{color:var(--muted);font-size:14px;line-height:1.8}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:26px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#202638,#171a26)}.ico{width:40px;height:40px;display:grid;place-items:center;background:#9cff4f19;color:var(--green);border-radius:10px;font-size:21px}.card h3{font-size:16px;margin:20px 0 8px}.card p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}
+.panel{margin:0 0 35px;padding:48px;border-radius:18px;border:1px solid #9cff4f44;background:linear-gradient(110deg,#222a3d,#191e2a);display:flex;justify-content:space-between;align-items:center;gap:25px}.panel h2{font-size:36px;letter-spacing:-2px;margin:13px 0}.panel p{max-width:500px;color:var(--muted);font-size:13px;line-height:1.8}.about{text-align:center;max-width:760px;margin:auto;padding:30px 0 80px}footer{max-width:1120px;margin:auto;padding:25px 24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;color:#81899d;font-size:11px}
+@media(max-width:700px){header{height:68px;padding:0 16px}nav{display:none}header .btn{padding:11px;font-size:10px}main{padding:0 19px}.hero{grid-template-columns:1fr;text-align:center;padding:65px 0 40px}.hero .tag,.actions{justify-content:center}.lead{margin:auto}.art{height:310px}.logo{transform:scale(.88) rotate(-5deg)}.ring{width:280px}.ring.r2{height:300px}.stats{gap:6px}.stats div{flex-direction:column;gap:4px;text-align:center;font-size:10px}.content{padding:70px 0!important}.cards{grid-template-columns:1fr}.panel{margin:0 0 20px;padding:30px 22px;display:block;text-align:center}.panel .tag{display:block}.panel h2{font-size:30px}.panel .btn{margin-top:12px}.about{padding:30px 0 65px}footer{padding:22px 16px;gap:12px;flex-wrap:wrap}footer span{width:100%;order:3}}
+</style>
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<header>
+<a class="brand" href="#"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3 62 15 80 12 85 30 99 42 91 58 96 77 77 83 66 98 48 91 31 98 21 81 3 73 10 55 1 39 17 26 17 9 37 13Z" fill="#1d2a24" stroke="#9cff4f" stroke-width="3"/><path d="M25 67 43 29h14L39 67h26l-7 12H19Z" fill="#9cff4f"/></svg><span>CLIX <b>BOT</b></span></a>
+<nav><a href="#features">Features</a><a href="#about">About</a><a href="#install">Get started</a></nav>
+<a class="btn" href="#install">Add to Discord ↗</a>
+</header>
+<main>
+<section class="hero">
+<div><div class="tag">YOUR DISCORD, UNDER CONTROL</div><h1>Make your server<br><span class="green">stand out.</span></h1><p class="lead">Meet CLIX BOT — a home for your Discord community tools. Simple setup, clear controls, and room to grow.</p><div class="actions"><a class="btn" id="invite1" href="#">Add CLIX BOT ↗</a><a class="btn ghost" href="#features">Explore features</a></div></div>
+<div class="art"><div class="ring"></div><div class="ring r2"></div><div class="logo"><svg viewBox="0 0 100 100"><path d="M50 3 62 15 80 12 85 30 99 42 91 58 96 77 77 83 66 98 48 91 31 98 21 81 3 73 10 55 1 39 17 26 17 9 37 13Z" fill="#1d2a24" stroke="#9cff4f" stroke-width="3"/><path d="M25 67 43 29h14L39 67h26l-7 12H19Z" fill="#9cff4f"/></svg><strong>CLIX <span>BOT</span></strong><small>COMMUNITY TOOLS</small></div><div class="chip c1">✦ Smart tools</div><div class="chip c2">● Server ready</div></div>
+</section>
+<div class="stats"><div><b>01</b> Easy to start</div><div><b>02</b> Clean experience</div><div><b>03</b> Built for communities</div></div>
+<section class="content" id="features"><div class="center"><div class="tag">WHAT YOU GET</div><h2>Tools that keep things <span class="green">simple.</span></h2><p>Start with the basics and expand your server setup as CLIX BOT grows.</p></div><div class="cards"><article class="card"><div class="ico">✦</div><h3>Community tools</h3><p>A central place to introduce the bot and its capabilities to your members.</p></article><article class="card"><div class="ico">⌘</div><h3>Clear setup</h3><p>Direct members and admins to the right place to get started.</p></article><article class="card"><div class="ico">◇</div><h3>Room to grow</h3><p>A flexible home page ready for future bot features and dashboard connections.</p></article></div></section>
+<section class="panel" id="install"><div><div class="tag">READY WHEN YOU ARE</div><h2>Bring CLIX BOT<br>to your server.</h2><p>Use the Discord install link to add the application to a server where you have permission to manage apps.</p></div><a class="btn" id="invite2" href="#">Install on Discord ↗</a></section>
+<section class="about" id="about"><div class="tag">ABOUT CLIX BOT</div><h2>Made for your community.</h2><p>CLIX BOT is your Discord community companion. This website is its public home; interactive moderation and dashboard controls require the bot service to be configured and online.</p></section>
+</main>
+<footer><a class="brand" href="#">CLIX <b>BOT</b></a><span>© <span id="year"></span> CLIX BOT. All rights reserved.</span><a href="#">Back to top ↑</a></footer>
+<script>
+const id="1581725905334575176";
+const url="https://discord.com/oauth2/authorize?client_id="+id+"&scope=bot%20applications.commands&permissions=0";
+document.getElementById("invite1").href=url;
+document.getElementById("invite2").href=url;
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
